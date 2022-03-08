@@ -1,4 +1,4 @@
-# 4G Communication
+# Overview
 
 The on-board RPi is connected to the internet through the sixfab 4G/LTE shield. This connection requires an SIM card through sixfab or one on the approved list (see sixfab documentation). The GCS software connects to the RPi through UDP ports and the GCS computer's public IP. This means router level access is required to setup port forwarding to the target device (i.e. the GCS computer). 
 
@@ -7,7 +7,7 @@ Once this link is made, the GCS can perform all the original actions associated 
 The RPi can be accessed through a network tunnel on sixfab. Additional connection can be made through reverse ssh tunneling. This second method requires some set up to get started (see subsection).
 
 
-## Reverse SSH Tunnel
+# Reverse SSH Tunnel
 If using windows, download the Ubuntu app. Set up openssh,
 ```
 sudo apt-get install openssh-server
@@ -26,3 +26,16 @@ They are stored in ```cd .ssh```, and the public key needs to be copied to the R
 ```
 cat id_rsa.pub
 ```
+The key should be copied to the ```.ssh``` folder on the RPi in a new file named, ```authorized_keys```. File editors like ```nano``` or ```vi``` can be used. Also a directory can be made by ```mkdir .ssh``` if one doesn't exist. Once this is down you can restart ssh on the RPi, 
+```
+sudo systemctl restart ssh
+```
+The process needs to be reversed for the ```authorized_keys``` folder on the desktop. The ssh ports should be changed for security reasons, 
+```
+sudo nano /etc/ssh/sshd_config
+```
+Uncomment out ```#Port 22``` and change to different port (e.g. 5000), ```Port 5000```. Then the ssh needs to be restarted, 
+```
+sudo service ssh restart
+```
+
