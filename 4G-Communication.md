@@ -38,4 +38,8 @@ Uncomment out ```#Port 22``` and change to different port (e.g. 5000), ```Port 5
 ```
 sudo service ssh restart
 ```
-
+On the RPi side, 
+```
+ssh -f -N -T -R 2222:localhost:22 <username>@1.2.3.4 - p 5000
+```
+where ```1.2.3.4``` represents the public IP for your device/router, and ```<username>``` is replaced with your devices Ubuntu user name.
