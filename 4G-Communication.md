@@ -9,4 +9,12 @@ The RPi can be accessed through a network tunnel on sixfab. Additional connectio
 
 ## Reverse SSH Tunnel
 If using windows, download the Ubuntu app. Set up openssh,
-```sudo apt-get install openssh-server```
+```
+sudo apt-get install openssh-server
+```
+Before you run the server you may need to setup hostkeys, 
+```
+sudo ssh-keygen -A
+cd /etc/ssh/
+sudo /etc/init.s/ssh start
+```
