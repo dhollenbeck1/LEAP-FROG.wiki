@@ -13,4 +13,6 @@
 ## Dronekit
 1. [connecting to a vehicle](https://dronekit-python.readthedocs.io/en/latest/guide/connecting_vehicle.html)
 2. [github](https://github.com/dronekit/dronekit-python)
+3. [3DR documentation](http://dronekit.io/)
+
 
