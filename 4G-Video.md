@@ -5,3 +5,8 @@ On the raspberrypi side,
 ```
 sudo raspivid -t 0 -h 720 -w 1024 -fps 25 -hf -b 2000000 -o - | gst-launch-1.0 -v fdsrc ! h264parse ! rtph264pay config-interval=1 pt=96 ! udpsink host=192.168.1.40 port=5600
 ```
+The ip address and port number will be specific to your current network configuration. On QGroundControl, the video can be received by setting the video type to udp and entering the port number. On MissionPlanner the forums suggest the following command, 
+```
+udpsrc port=5600 buffer-size=90000 ! application/x-rtp ! decodebin ! queue leaky=2 ! videoconvert ! video/x-raw,format=BGRA ! appsink name=outsink sync=false
+```
+however, this does not work. 
