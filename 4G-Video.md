@@ -1,5 +1,8 @@
 # Overview
-The 4G video transmission can be streamed using gstreamer1.0-tools. 
+The 4G video transmission can be streamed using gstreamer,
+```
+sudo apt-get install gstreamer1.0-tools
+``` 
 
 On the raspberrypi side, 
 ```
