@@ -16,3 +16,6 @@ however, this does not work. This is an alternate command,
 ```
 udpsrc port=5600 buffer-size=90000 ! application/x-rtp ! rtph264depay ! avdec_h264 ! queue leaky=2 ! videoconvert ! video/x-raw,format=BGRA ! appsink name=outsink sync=false
 ```
+
+# links
+[Streaming with picamera in script](https://randomnerdtutorials.com/video-streaming-with-raspberry-pi-camera/)
