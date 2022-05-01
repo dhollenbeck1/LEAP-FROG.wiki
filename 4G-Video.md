@@ -9,4 +9,7 @@ The ip address and port number will be specific to your current network configur
 ```
 udpsrc port=5600 buffer-size=90000 ! application/x-rtp ! decodebin ! queue leaky=2 ! videoconvert ! video/x-raw,format=BGRA ! appsink name=outsink sync=false
 ```
-however, this does not work. 
+however, this does not work. This is an alternate command, 
+```
+udpsrc port=5600 buffer-size=90000 ! application/x-rtp ! rtph264depay ! avdec_h264 ! queue leaky=2 ! videoconvert ! video/x-raw,format=BGRA ! appsink name=outsink sync=false
+```
