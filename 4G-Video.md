@@ -1,5 +1,5 @@
 # Overview
-The 4G video transmission can be streamed using gstreamer,
+The 4G video transmission can be streamed using gstreamer or other tools such as [mjpeg-streamer](https://github.com/jacksonliam/mjpg-streamer). For gstreamer,
 ```
 sudo apt-get install gstreamer1.0-tools
 ``` 
