@@ -12,11 +12,16 @@ This wiki serves to document the CITRIS Aviation Prize proposal progress and dem
 ## Flight Plan (TEAM)
 * 8:00 - Team arrival, debrief and equipment setup
 * 9:00 - Mission debrief (presentation - Derek)
-* 10:15 - Mission Launch
-* ?? - Loiter to altitude
-* ?? - Loiter at Control handoff point 1 (environmental survey)
+* 9:45 - Travel to launch site (Derek in Gator), start preflight checks (Team)
+* 10:15 - Mission Launch: Loiter to altitude
+* ?? - Control handoff: Loiter at point 1 (environmental survey)
 * ?? - Environmental survey
-* ?? - 
+* ?? - Control handoff: Loiter at point 2 (mobile leg)
+* ?? - Mobile leg: from Future Rd (across from North bowl 2) to smart farm.
+* ?? - Control handoff: Loiter at point 3 (cruising leg)
+* ?? - Cruising leg: north of smart farm until endurance requirement met or battery limit reached.
+* 13:00 - Mission land: Loiter to altitude, VTOL land, and aircraft disarm
+* 13:05 - Aircraft display
 
 # Demonstration Itinerary (ATENDEES)
 * 8:45 - Arrival to UCM
@@ -28,7 +33,7 @@ This wiki serves to document the CITRIS Aviation Prize proposal progress and dem
 * 12:00 - (optional) Command center tour (12:00-12:30) 
 * 12:30 - Travel to smart farm
 * 13:00 - Mission Land
-
+* 13:05 - Aircraft display
 
 # Current Progress
 ## Sub-system status
