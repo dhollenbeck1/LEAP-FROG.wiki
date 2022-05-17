@@ -12,12 +12,22 @@ This wiki serves to document the CITRIS Aviation Prize proposal progress and dem
 ## Flight Plan (TEAM)
 * 8:00 - Team arrival, debrief and equipment setup
 * 9:00 - Mission debrief (presentation - Derek)
-* 10:15 - Launch
+* 10:15 - Mission Launch
+* ?? - Loiter to altitude
+* ?? - Loiter at Control handoff point 1 (environmental survey)
+* ?? - Environmental survey
+* ?? - 
 
-# Demonstration Itinerary
-* 8:00 - Team arrival, debrief and equipment setup
+# Demonstration Itinerary (ATENDEES)
+* 8:45 - Arrival to UCM
 * 9:00 - Mission debrief (presentation - Derek)
-* 10:15 - Launch
+* 9:45 - Travel to launch site
+* 10:15 - Mission Launch
+* 10:45 - Aircraft subsystems (presentations - Students)
+* 11:30 - Break for Lunch
+* 12:00 - (optional) Command center tour (12:00-12:30) 
+* 12:30 - Travel to smart farm
+* 13:00 - Mission Land
 
 
 # Current Progress
