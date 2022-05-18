@@ -4,12 +4,26 @@ Updated: 5/17/2022 DH
 
 This wiki serves to document the CITRIS Aviation Prize proposal progress and demo.
 
-# Flight Operations
+# Demonstration Itinerary (ATENDEES)
+* 8:45 - Arrival to UCM
+* 9:00 - Mission debrief (presentation - Derek)
+* 9:45 - Travel to launch site
+* 10:15 - Mission Launch
+* 10:45 - Aircraft subsystems (presentations - Students)
+* 11:30 - Break for Lunch
+* 12:00 - (optional) Command center tour (12:00-12:30) 
+* 12:30 - Travel to smart farm
+* 13:00 - Mission Land
+* 13:05 - Aircraft display
+
+![](https://github.com/dhollenbeck1/LEAP-FROG/blob/main/_images/demonstrationagenda_v1.PNG?raw=true)
+
+# Flight Operations (TEAM)
 
 ## Flight Schedule
 5/17/22 - Projected flight window from June 19-21 with targeted demonstration date June 20.  
 
-## Flight Plan (TEAM)
+## Flight Plan 
 * 8:00 - Team arrival, debrief and equipment setup
 * 9:00 - Mission debrief (presentation - Derek)
 * 9:45 - Travel to launch site (Derek in Gator), start preflight checks (Team)
@@ -23,17 +37,7 @@ This wiki serves to document the CITRIS Aviation Prize proposal progress and dem
 * 13:00 - Mission land: Loiter to altitude, VTOL land, and aircraft disarm
 * 13:05 - Aircraft display
 
-# Demonstration Itinerary (ATENDEES)
-* 8:45 - Arrival to UCM
-* 9:00 - Mission debrief (presentation - Derek)
-* 9:45 - Travel to launch site
-* 10:15 - Mission Launch
-* 10:45 - Aircraft subsystems (presentations - Students)
-* 11:30 - Break for Lunch
-* 12:00 - (optional) Command center tour (12:00-12:30) 
-* 12:30 - Travel to smart farm
-* 13:00 - Mission Land
-* 13:05 - Aircraft display
+![](https://github.com/dhollenbeck1/LEAP-FROG/blob/main/_images/flightoperations_v1.PNG?raw=true)
 
 # Current Progress
 ## Sub-system status
