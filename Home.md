@@ -8,31 +8,31 @@ This wiki serves to document the CITRIS Aviation Prize proposal progress and dem
 
 ## Demonstration Itinerary (ATENDEES)
 * 8:45 - Arrival to UCM
-* 9:00 - Mission debrief (presentation - Derek)
-* 9:45 - Travel to launch site
-* 10:15 - Mission Launch
-* 10:45 - Aircraft subsystems (presentations - Students)
-* 11:30 - Break for Lunch
-* 12:00 - (optional) Command center tour (12:00-12:30) 
-* 12:30 - Travel to smart farm
-* 13:00 - Mission Land
-* 13:05 - Aircraft display
+* 9:00 - (1) Mission debrief (presentation - Derek)
+* 9:45 - (1)->(2) Travel to launch site
+* 10:15 - (2) Mission Launch
+* 10:45 - (1) Aircraft subsystems (presentations - Students)
+* 11:30 - (3) Break for Lunch
+* 12:00 - (3) or (4) Command center tour from 12:00-12:30 (optional)
+* 12:30 - (3)->(5) Travel to smart farm
+* 13:00 - (5) Mission Land
+* 13:05 - (5) Aircraft display
 
 ![](https://github.com/dhollenbeck1/LEAP-FROG/blob/main/_images/demonstrationagenda_v1.PNG?raw=true)
 
 ## Flight Operations (TEAM)
-* 8:00 - Team arrival, debrief and equipment setup
-* 9:00 - Mission debrief (presentation - Derek)
-* 9:45 - Travel to launch site (Derek in Gator), start preflight checks (Team)
-* 10:15 - Mission Launch: Loiter to altitude
-* ?? - Control handoff: Loiter at point 1 (environmental survey)
-* ?? - Environmental survey
-* ?? - Control handoff: Loiter at point 2 (mobile leg)
-* ?? - Mobile leg: from Future Rd (across from North bowl 2) to smart farm.
-* ?? - Control handoff: Loiter at point 3 (cruising leg)
-* ?? - Cruising leg: north of smart farm until endurance requirement met or battery limit reached.
-* 13:00 - Mission land: Loiter to altitude, VTOL land, and aircraft disarm
-* 13:05 - Aircraft display
+* 8:00 - (2) Team arrival, debrief and equipment setup
+* 9:00 - (1) Mission debrief (presentation - Derek)
+* 9:45 - (1)->(2) Travel to launch site (Derek in Gator), start preflight checks (Team)
+* 10:15 - (2) Mission Launch: Loiter to altitude
+* ?? - (3) Control handoff: Loiter at point 1 (environmental survey)
+* ?? - (4) Environmental survey
+* ?? - (5) Control handoff: Loiter at point 2 (mobile leg)
+* ?? - (6) Mobile leg: from Future Rd (across from North bowl 2) to smart farm.
+* ?? - (7) Control handoff: Loiter at point 3 (cruising leg)
+* ?? - (8) Cruising leg: north of smart farm until endurance requirement met or battery limit reached.
+* 13:00 - (8)->(9) Mission land: Loiter to altitude, VTOL land, and aircraft disarm
+* 13:05 - (9) Aircraft display
 
 ![](https://github.com/dhollenbeck1/LEAP-FROG/blob/main/_images/flightoperations_v1.PNG?raw=true)
 
