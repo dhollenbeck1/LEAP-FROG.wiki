@@ -38,7 +38,8 @@ This wiki serves to document the CITRIS Aviation Prize proposal progress and dem
 
 ## Current Progress
 ### Sub-system status
-![Connection diagram showing current progress of the LEAP-FROG project.](https://github.com/dhollenbeck1/LEAP-FROG/blob/main/_images/constilationPlot_20220412.png?raw=true)
+![Connection diagram showing current progress of the LEAP-FROG project.](https://github.com/dhollenbeck1/LEAP-FROG/blob/main/_images/constilationPlot_20220523.png?raw=true)
+
 
 ## Web Pages
 1. [4G Communication](https://github.com/dhollenbeck1/LEAP-FROG/wiki/4G-Communication)
