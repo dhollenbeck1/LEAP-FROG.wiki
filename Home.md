@@ -4,6 +4,9 @@ Updated: 5/17/2022 DH
 
 This wiki serves to document the CITRIS Aviation Prize proposal progress and demo.
 
+## Updates
+5/17/22 - Projected flight window from June 19-21 with targeted demonstration date June 20.  
+
 # Demonstration Itinerary (ATENDEES)
 * 8:45 - Arrival to UCM
 * 9:00 - Mission debrief (presentation - Derek)
@@ -19,11 +22,6 @@ This wiki serves to document the CITRIS Aviation Prize proposal progress and dem
 ![](https://github.com/dhollenbeck1/LEAP-FROG/blob/main/_images/demonstrationagenda_v1.PNG?raw=true)
 
 # Flight Operations (TEAM)
-
-## Flight Schedule
-5/17/22 - Projected flight window from June 19-21 with targeted demonstration date June 20.  
-
-## Flight Plan 
 * 8:00 - Team arrival, debrief and equipment setup
 * 9:00 - Mission debrief (presentation - Derek)
 * 9:45 - Travel to launch site (Derek in Gator), start preflight checks (Team)
