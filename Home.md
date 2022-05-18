@@ -1,13 +1,12 @@
+# Project LEAP-FROG
 Welcome to the LEAP-FROG wiki!
-
-Updated: 5/17/2022 DH
 
 This wiki serves to document the CITRIS Aviation Prize proposal progress and demo.
 
 ## Updates
 5/17/22 - Projected flight window from June 19-21 with targeted demonstration date June 20.  
 
-# Demonstration Itinerary (ATENDEES)
+## Demonstration Itinerary (ATENDEES)
 * 8:45 - Arrival to UCM
 * 9:00 - Mission debrief (presentation - Derek)
 * 9:45 - Travel to launch site
@@ -21,7 +20,7 @@ This wiki serves to document the CITRIS Aviation Prize proposal progress and dem
 
 ![](https://github.com/dhollenbeck1/LEAP-FROG/blob/main/_images/demonstrationagenda_v1.PNG?raw=true)
 
-# Flight Operations (TEAM)
+## Flight Operations (TEAM)
 * 8:00 - Team arrival, debrief and equipment setup
 * 9:00 - Mission debrief (presentation - Derek)
 * 9:45 - Travel to launch site (Derek in Gator), start preflight checks (Team)
@@ -37,10 +36,10 @@ This wiki serves to document the CITRIS Aviation Prize proposal progress and dem
 
 ![](https://github.com/dhollenbeck1/LEAP-FROG/blob/main/_images/flightoperations_v1.PNG?raw=true)
 
-# Current Progress
-## Sub-system status
+## Current Progress
+### Sub-system status
 ![Connection diagram showing current progress of the LEAP-FROG project.](https://github.com/dhollenbeck1/LEAP-FROG/blob/main/_images/constilationPlot_20220412.png?raw=true)
 
-# Web Pages
+## Web Pages
 1. [4G Communication](https://github.com/dhollenbeck1/LEAP-FROG/wiki/4G-Communication)
 2. [4G Video](https://github.com/dhollenbeck1/LEAP-FROG/wiki/4G-Video)
