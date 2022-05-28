@@ -4,6 +4,7 @@ Welcome to the LEAP-FROG wiki!
 This wiki serves to document the CITRIS Aviation Prize proposal progress and demo.
 
 ## Updates
+5/27/22 - Flight demonstration date moved to June 23. 
 5/17/22 - Projected flight window from June 19-21 with targeted demonstration date June 20.  
 
 ## Demonstration Itinerary (ATENDEES)
@@ -11,9 +12,9 @@ This wiki serves to document the CITRIS Aviation Prize proposal progress and dem
 * 9:00 - (1) Mission debrief (presentation - Derek)
 * 9:45 - (1)->(2) Travel to launch site
 * 10:15 - (2) Mission Launch
-* 10:45 - (1) Aircraft subsystems (presentations - Students)
+* 10:45 - (1) Free viewing / walk to (3) / walk to (4)
 * 11:30 - (3) Break for Lunch
-* 12:00 - (3) or (4) Command center tour from 12:00-12:30 (optional)
+* 12:00 - (3) Lab tour or (4) Command center from 12:00-12:30 (optional)
 * 12:30 - (3)->(5) Travel to smart farm
 * 13:00 - (5) Mission Land
 * 13:05 - (5) Aircraft display
