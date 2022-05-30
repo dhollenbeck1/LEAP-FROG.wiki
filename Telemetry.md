@@ -1,0 +1,3 @@
+The aircraft communicates telemetry between the ground control station and the aircraft via RFD900+ modems (or transceivers), also referred to as radios. The radios can be programmed using RFDTools with the radio connected via FTDI cable. The documentation on the radios can be found [here](https://files.rfdesign.com.au/Files/documents/Software%20manual.pdf) and the firmware is found [here](https://files.rfdesign.com.au/firmware/).
+
+The aircraft radio has a nodeID of 0, whereas the three GCS radios are using nodeID of 1. Additionally, the GCS computers must use a different systemID (found in the config tab inside mission planner). For example, if the first GCS default is 255, the other two can be set to 254 and 253. 
