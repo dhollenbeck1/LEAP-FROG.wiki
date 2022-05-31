@@ -1,5 +1,7 @@
 # Overview
-...
+This page provides a top-level overview of the co-pilot system along with helpful links and the current setup. 
+
+
 # Communication with Pixhawk
 ## MAVLink 
 [Ardupilot documentation](https://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html)
