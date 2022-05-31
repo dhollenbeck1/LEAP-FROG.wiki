@@ -2,10 +2,14 @@
 This page provides a top-level overview of the co-pilot system along with helpful links and the current setup. 
 
 Contents
+* Equipment setup
 * Sate-Machine Overview and Hierarchy
 * Wiring Diagram
 * Dronekit wrapper
 * Appendix 1: Communication with Pixhawk
+
+## Equipment Setup
+The co-pilot system is built using a system on a chip device, such as the Raspberry Pi (RPi) 4 (or equivalent). The RPi Buster (legacy) OS is installed using the `Raspberry Pi Imager` software.
 
 ## State-Machine Overview and Hierarchy
 ...
