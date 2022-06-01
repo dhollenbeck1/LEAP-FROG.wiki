@@ -14,6 +14,16 @@ The co-pilot system is built using a system on a chip device, such as the Raspbe
 sudo apt-get update
 sudp apt-get upgrade
 ```
+We then need to make sure pip is installed. 
+```
+sudo apt-get install python-pip python-dev
+```
+Then drone kit can be installed,
+```
+pip install dronekit
+pip install dronekit-sitl
+```
+See [Installing DroneKit](https://dronekit-python.readthedocs.io/en/latest/develop/installation.html) and [dronekit-sitl](https://github.com/dronekit/dronekit-sitl#dronekit-sitl) for more detailed installation instructions.
 
 ## State-Machine Overview and Hierarchy
 ...
