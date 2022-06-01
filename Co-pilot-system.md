@@ -25,6 +25,10 @@ pip install dronekit-sitl
 ```
 See [Installing DroneKit](https://dronekit-python.readthedocs.io/en/latest/develop/installation.html) and [dronekit-sitl](https://github.com/dronekit/dronekit-sitl#dronekit-sitl) for more detailed installation instructions.
 
+For remote access, the `vncserver` can be installed and connected over LAN. 
+
+The RPi is then connected to the pixhawk using one of the serial ports, (here is the [serial mapping](https://ardupilot.org/copter/docs/common-pixhawk-serial-names.html)). Information about the respective cube are located on the ardupilot website (ex. [black cube](https://ardupilot.org/copter/docs/common-thecube-overview.html))
+
 ## State-Machine Overview and Hierarchy
 ...
 
