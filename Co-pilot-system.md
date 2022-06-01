@@ -9,7 +9,11 @@ Contents
 * Appendix 1: Communication with Pixhawk
 
 ## Equipment Setup
-The co-pilot system is built using a system on a chip device, such as the Raspberry Pi (RPi) 4 (or equivalent). The RPi Buster (legacy) OS is installed using the `Raspberry Pi Imager` software.
+The co-pilot system is built using a system on a chip device, such as the Raspberry Pi (RPi) 4 (or equivalent). The RPi Buster (legacy) OS is installed using the `Raspberry Pi Imager` software. Then should, 
+```
+sudo apt-get update
+sudp apt-get upgrade
+```
 
 ## State-Machine Overview and Hierarchy
 ...
