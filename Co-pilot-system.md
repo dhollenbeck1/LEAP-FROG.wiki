@@ -52,5 +52,6 @@ The RPi is then connected to the pixhawk using one of the serial ports, (here is
 1. [connecting to a vehicle](https://dronekit-python.readthedocs.io/en/latest/guide/connecting_vehicle.html)
 2. [github](https://github.com/dronekit/dronekit-python)
 3. [3DR documentation](http://dronekit.io/)
+4. [State and vehicle settings](https://dronekit-python.readthedocs.io/en/latest/guide/vehicle_state_and_parameters.html)
 
 
