@@ -18,3 +18,5 @@ Test
 
 [2] [OpenVino Installation for Raspbian OS](https://docs.openvino.ai/2021.3/openvino_docs_install_guides_installing_openvino_raspbian.html)
 
+[3] [Running OpenVino Hello Classification Python](https://github.com/openvinotoolkit/openvino/tree/master/samples/python/hello_classification)
+
