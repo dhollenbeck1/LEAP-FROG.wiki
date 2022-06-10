@@ -4,8 +4,6 @@
 
 Download l_openvino_toolkit_runtime_raspbian_p_2021.4.752.tgz from [1]. Once done, follow the installation steps in [2].
 
-Installation: [2]
-
 ### Test2
 
 ```Test``` 
