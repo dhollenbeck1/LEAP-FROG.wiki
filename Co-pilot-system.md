@@ -40,6 +40,8 @@ For the MAVLINK 2 connection with the Pixhawk. The baudrate needs to be set to 1
 ```sudo raspi-config```
 The login shell needs to be disabled ('no' at prompt). 
 
+#### for further documentation regarding setting up the pixhawk to communicate with a raspberry pi, see website: https://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html
+
 ## State-Machine Overview and Hierarchy
 ...
 
