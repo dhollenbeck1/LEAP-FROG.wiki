@@ -29,6 +29,17 @@ For remote access, the `vncserver` can be installed and connected over LAN.
 
 The RPi is then connected to the pixhawk using one of the serial ports, (here is the [serial mapping](https://ardupilot.org/copter/docs/common-pixhawk-serial-names.html)). Information about the respective cube are located on the ardupilot website (ex. [black cube](https://ardupilot.org/copter/docs/common-thecube-overview.html))
 
+### For Raspberry Pi 3 Models
+For the MAVLINK 2 connection with the Pixhawk. The baudrate needs to be set to 921600 and the serial port enabled on the raspberry pi side using 
+```sudo raspi-config```
+The login shell needs to be disabled ('no' at prompt). 
+
+
+### For Raspberry Pi 4 Models
+For the MAVLINK 2 connection with the Pixhawk. The baudrate needs to be set to 115200 and the serial port enabled on the raspberry pi side using 
+```sudo raspi-config```
+The login shell needs to be disabled ('no' at prompt). 
+
 ## State-Machine Overview and Hierarchy
 ...
 
