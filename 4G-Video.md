@@ -21,5 +21,15 @@ however, this does not work. This is an alternate command,
 udpsrc port=5600 buffer-size=90000 ! application/x-rtp ! rtph264depay ! avdec_h264 ! queue leaky=2 ! videoconvert ! video/x-raw,format=BGRA ! appsink name=outsink sync=false
 ```
 
+
+# updated commands
+```
+sudo raspivid -t 0 -h 160 -w 240 -fps 10 -hf -b 2000000 -o - | gst-launch-1.0 -v fdsrc ! h264parse ! rtph264pay config-interval=1 pt=96 ! udpsink host=10.49.0.4 port=5600
+```
+
+```
+udpsrc port=5600 buffer-size=2000000 ! application/x-rtp ! rtph264depay ! avdec_h264 ! queue leaky=2 ! videoconvert ! video/x-raw,format=BGRA ! appsink name=outsink sync=false
+```
+
 # links
 [Streaming with picamera in script](https://randomnerdtutorials.com/video-streaming-with-raspberry-pi-camera/)
