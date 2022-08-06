@@ -17,11 +17,11 @@ This wiki serves to document the CITRIS Aviation Prize proposal progress and dem
 5/17/22 - Projected flight window from June 19-21 with targeted demonstration date June 20.  
 
 ## Demonstration Itinerary (ATENDEES)
-* 8:45 - Arrival to UCM
-* 9:00 - Preflight checks
+* 8:45 - Arrival to UCM (parking located at yellow star)
+* 9:00 - Preflight checks (takeoff and landing area)
 * 9:15 - Mission Launch
 * 11:45 - Mission Land
-* 12:15 - Lunch / Mission Debrief
+* 12:15 - Lunch / Mission Debrief (SSB 170, located at green triangle)
 * 1:00 - Conclude
 
 ![](https://github.com/dhollenbeck1/LEAP-FROG/blob/main/_images/map_v1.png?raw=true)
