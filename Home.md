@@ -4,6 +4,11 @@ Welcome to the LEAP-FROG wiki!
 This wiki serves to document the CITRIS Aviation Prize proposal progress and demo.
 
 ## Updates
+8/5/22 - 
+* Flight demonstration date set to Aug 12, 2022. RSVP has been sent out as well. 
+* The on Aug 4, 2022 conducted an airspeed optimization test, and tuning of the waypoint (L1) navigation controller. Rough estimates indicate 24 m/s cruising speed as optimal. 
+* Additionally, a 120 m waypoint detection radius with the L1 period tuning parameter set to 25-27 (damping = 0.75) observed good tracking performance given a 300 m by 300 m box. 
+* To reduce in-flight oscillations during the survey with high bank angle, the aircraft bank angle max is set to 30deg. This coincides with the previously updated parameters to provide the smoothest flight possible (preserving energy and extending flight time).
 5/27/22 - Flight demonstration date moved to June 23. 
 5/17/22 - Projected flight window from June 19-21 with targeted demonstration date June 20.  
 
