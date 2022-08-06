@@ -12,6 +12,8 @@ This wiki serves to document the CITRIS Aviation Prize proposal progress and dem
 
 
 5/27/22 - Flight demonstration date moved to June 23. 
+
+
 5/17/22 - Projected flight window from June 19-21 with targeted demonstration date June 20.  
 
 ## Demonstration Itinerary (ATENDEES)
