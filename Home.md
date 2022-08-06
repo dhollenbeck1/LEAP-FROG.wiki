@@ -24,7 +24,7 @@ This wiki serves to document the CITRIS Aviation Prize proposal progress and dem
 * 12:15 - Lunch / Mission Debrief
 * 1:00 - Conclude
 
-![](https://github.com/dhollenbeck1/LEAP-FROG/blob/main/_images/map_v1.PNG?raw=true)
+![](https://github.com/dhollenbeck1/LEAP-FROG/blob/main/_images/map_v1.png?raw=true)
 
 ## Flight Operations (TEAM)
 * 8:00 - (2) Team arrival, debrief and equipment setup
