@@ -18,15 +18,11 @@ This wiki serves to document the CITRIS Aviation Prize proposal progress and dem
 
 ## Demonstration Itinerary (ATENDEES)
 * 8:45 - Arrival to UCM
-* 9:00 - (1) Mission debrief (presentation - Derek)
-* 9:45 - (1)->(2) Travel to launch site
-* 10:15 - (2) Mission Launch
-* 10:45 - (1) Free viewing / walk to (3) / walk to (4)
-* 11:30 - (3) Break for Lunch
-* 12:00 - (3) Lab tour or (4) Command center from 12:00-12:30 (optional)
-* 12:30 - (3)->(5) Travel to smart farm
-* 13:00 - (5) Mission Land
-* 13:05 - (5) Aircraft display
+* 9:00 - Preflight checks
+* 9:15 - Mission Launch
+* 11:45 - Mission Land
+* 12:15 - Lunch / Mission Debrief
+* 1:00 - Conclude
 
 ![](https://github.com/dhollenbeck1/LEAP-FROG/blob/main/_images/demonstrationagenda_v1.PNG?raw=true)
 
