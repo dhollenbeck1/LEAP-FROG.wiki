@@ -27,18 +27,18 @@ This wiki serves to document the CITRIS Aviation Prize proposal progress and dem
 ![](https://github.com/dhollenbeck1/LEAP-FROG/blob/main/_images/map_v1.png?raw=true)
 
 ## Flight Operations (TEAM)
-* 8:00 - (2) Team arrival, debrief and equipment setup
-* 9:00 - (1) Mission debrief (presentation - Derek)
-* 9:45 - (1)->(2) Travel to launch site (Derek in Gator), start preflight checks (Team)
-* 10:15 - (2) Mission Launch: Loiter to altitude
-* ?? - (3) Control handoff: Loiter at point 1 (environmental survey)
-* ?? - (4) Environmental survey
-* ?? - (5) Control handoff: Loiter at point 2 (mobile leg)
-* ?? - (6) Mobile leg: from Future Rd (across from North bowl 2) to smart farm.
-* ?? - (7) Control handoff: Loiter at point 3 (cruising leg)
-* ?? - (8) Cruising leg: north of smart farm until endurance requirement met or battery limit reached.
-* 13:00 - (8)->(9) Mission land: Loiter to altitude, VTOL land, and aircraft disarm
-* 13:05 - (9) Aircraft display
+* 8:00 - Team arrival (takeoff area), debrief and equipment setup
+* 9:00 - Aircraft pre-flight checks, start 4G communication to GCS in SSB 170
+* 9:15 - Team 1 launches aircraft (Gator on standby), Team 2 moves to environmental survey. 
+* 9:20 - Team 1 follows aircraft to control point 1 via gator.
+* 9:25 - Team 1 heads to environmental survey
+* 9:55 - Team 1 repositions north of environmental survey (preparing to move to control point 2)
+* 10:25 - Team 1 heads to control point 2 (first windmill), Team 2 moves back to launch/landing point.
+* 10:30 - Team 1 follows aircraft to launch/landing point (mobile leg of flight)
+* 10:50 - Team 1 and 2 monitor aircraft during cruising leg (endurance part of flight)
+* 11:45 - If endurance requirement met or battery limit reached, start landing sequence
+* 11:50 - Aircraft performs VTOL land, and aircraft disarm
+* 12:20 - Aircraft display in SSB 170
 
 ![](https://github.com/dhollenbeck1/LEAP-FROG/blob/main/_images/flightoperations_v1.PNG?raw=true)
 
