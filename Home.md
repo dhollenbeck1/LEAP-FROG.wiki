@@ -1,7 +1,7 @@
 # Project LEAP-FROG
 Welcome to the LEAP-FROG wiki!
 
-This wiki serves to document the CITRIS Aviation Prize proposal progress and demo.
+This wiki serves to document the CITRIS Aviation Prize proposal progress and demo. Questions regarding how to get to the launch site and parking please contact Leigh Bernacchi at (559)593-2123.
 
 ## Updates
 8/5/22 - 
