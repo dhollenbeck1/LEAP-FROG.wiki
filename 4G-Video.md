@@ -35,6 +35,8 @@ From Michael Osborne
 ```
 udpsrc port=9000 caps="application/x-rtp, media=(string)video, clock-rate=(int)90000, encoding-name=(string)H264" ! rtph264depay ! avdec_h264 ! videoconvert ! video/x-raw,format=BGRA ! appsink name=outsink
 ```
-
+```
+sudo raspivid -t 0 -h 160 -w 240 -fps 3 -rot 270 -b 2000000 -o - | gst-launch-1.0 -v fdsrc ! h264parse ! rtph264pay config-interval=1 pt=96 ! udpsink host=10.49.0.4 port=9000
+```
 # links
 [Streaming with picamera in script](https://randomnerdtutorials.com/video-streaming-with-raspberry-pi-camera/)
