@@ -31,5 +31,10 @@ sudo raspivid -t 0 -h 160 -w 240 -fps 10 -hf -b 2000000 -o - | gst-launch-1.0 -v
 udpsrc port=5600 buffer-size=2000000 ! application/x-rtp ! rtph264depay ! avdec_h264 ! queue leaky=2 ! videoconvert ! video/x-raw,format=BGRA ! appsink name=outsink sync=false
 ```
 
+From Michael Osborne
+```
+udpsrc port=9000 caps="application/x-rtp, media=(string)video, clock-rate=(int)90000, encoding-name=(string)H264" ! rtph264depay ! avdec_h264 ! videoconvert ! video/x-raw,format=BGRA ! appsink name=outsink
+```
+
 # links
 [Streaming with picamera in script](https://randomnerdtutorials.com/video-streaming-with-raspberry-pi-camera/)
