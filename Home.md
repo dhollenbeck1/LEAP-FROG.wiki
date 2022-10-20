@@ -4,6 +4,10 @@ Welcome to the LEAP-FROG wiki!
 This wiki serves to document the CITRIS Aviation Prize proposal progress and demo. Questions regarding how to get to the launch site and parking please contact Leigh Bernacchi at (559)593-2123.
 
 ## Updates
+10/20/22 - 
+* The flight demo is on schedule for Oct 21, 2022. See itinerary below.
+
+
 8/5/22 - 
 * Flight demonstration date set to Aug 12, 2022. RSVP has been sent out as well. 
 * The on Aug 4, 2022 conducted an airspeed optimization test, and tuning of the waypoint (L1) navigation controller. Rough estimates indicate 24 m/s cruising speed as optimal. 
@@ -17,26 +21,27 @@ This wiki serves to document the CITRIS Aviation Prize proposal progress and dem
 5/17/22 - Projected flight window from June 19-21 with targeted demonstration date June 20.  
 
 ## Demonstration Itinerary (ATENDEES)
-* 12:30 - Arrival to UCM, room SSM 116 (parking located at yellow star)
-* 9:00 - walk to takeoff and landing area
-* 9:15 - Mission Launch
-* 11:45 - Mission Land
-* 12:15 - Lunch / Mission Debrief (SSB 170, located at green triangle)
-* 1:00 - Conclude
+* 12:15 - Arrival to UCM, room SSM 116 (parking located at LeGrand and North Bowl)
+* 12:30 - Opening Remarks and catered lunch
+* 1:15 - Walk to launch site
+* 1:30 - Mission launch
+* 2:00-2:45 - Midflight Debrief (SSM 116) (Presentations from Jon Detka and Angel Jauregui)
+* 3:15-3:45 - Mission landing
+* 4:15-5:00 - Mission Debrief and Wrap Up (SSM 116)
 
 ![](https://github.com/dhollenbeck1/LEAP-FROG/blob/main/_images/map_v1.png?raw=true)
 
 ## Flight Operations (TEAM)
-* 8:00 - Team arrival (takeoff area), debrief and equipment setup
-* 9:00 - Aircraft pre-flight checks, start 4G communication to GCS in SSB 170
-* 9:15 - Team 1 launches aircraft (Gator on standby), Team 2 moves to environmental survey. 
-* 9:20 - Team 1 follows aircraft to control point 1 via gator.
-* 9:25 - Team 1 heads to environmental survey
-* 9:55 - Team 1 repositions north of environmental survey (preparing to move to control point 2)
-* 10:25 - Team 1 heads to control point 2 (first windmill), Team 2 moves back to launch/landing point.
-* 10:30 - Team 1 follows aircraft to launch/landing point (mobile leg of flight)
-* 10:50 - Team 1 and 2 monitor aircraft during cruising leg (endurance part of flight)
-* 11:45 - If endurance requirement met or battery limit reached, start landing sequence
-* 11:50 - Aircraft performs VTOL land, and aircraft disarm
-* 12:20 - Aircraft display in SSB 170
+* 12:00 - Team arrival (takeoff area), debrief and equipment setup
+* 1:00 - Aircraft pre-flight checks
+* 1:30 - Team 1 launches aircraft (Gator on standby), Team 2 moves to environmental survey. 
+* 1:35 - Team 1 follows aircraft to control point 1 via gator.
+* 1:40 - Team 1 heads to environmental survey
+* 2:10 - Team 1 repositions north of environmental survey (preparing to move to control point 2), Team 2 breaks down tent at environmental survey.
+* 2:40 - Team 1 heads to control point 2 (first windmill), Team 2 moves back to barn (standby to open two nearest gates for Team 1).
+* 2:45 - Team 1 follows aircraft to launch/landing point (mobile leg of flight)
+* 2:50 - Team 1 and 2 monitor aircraft during cruising leg at launch site (endurance part of flight)
+* 3:20 - If endurance requirement met or battery limit reached, start landing sequence
+* 3:30 - Aircraft performs VTOL land, and aircraft disarm
+* 4:15 - Aircraft display in SSM 116
 
